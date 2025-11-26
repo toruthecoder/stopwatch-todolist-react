@@ -8,7 +8,7 @@ import './App.css'
 function App() {
 
   return (
-    <Router basename='./'>
+    <Router>
       <Routes>
         <Route path='/' element={<Nav/>}>
             <Route index element={<HomePage/>} />
